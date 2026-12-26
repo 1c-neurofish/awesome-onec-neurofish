@@ -16,6 +16,7 @@
 2. https://github.com/FSerg/1C-SSH-Configurator-UI - UI обёртка для удалённой работы с агентом конфигуратора 1С через SSH.
 3. https://takopi.dev/ - общаяемся со своим ИИ-агентом через Telegram.
 4. https://github.com/Arman-Kudaibergenov/1c-ai-development-kit - готовая экосистема для разработки на 1С с помощью AI. Включает агентов, навыки (skills), правила, шаблоны конфигов и документацию по форматам 1С.
+5. https://github.com/uniteonline/1c-llm-api-integration - готовый BSL-модуль (LLMGateway1C.bsl) для 1С:Предприятие 8.3 с поддержкой OpenAI-совместимых LLM API (DeepSeek, GPT, локальный Ollama/vLLM), корректной отправкой UTF-8 без BOM и опциональным прокси маскирования ПДн под 152-ФЗ (https://github.com/uniteonline/llm-pii-mask-proxy).
 
 ## Официальные гайды для GPT-5
 
